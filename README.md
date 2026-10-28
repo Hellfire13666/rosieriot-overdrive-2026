@@ -2,6 +2,11 @@
 <div align="right"><a href="https://github.com/Hellfire13666/rosieriot-overdrive-2026/upload/main"><img alt="UPLOAD FILES" src="https://img.shields.io/badge/UPLOAD-FILES-00D9FF?style=flat-square&logo=github&logoColor=white"></a></div>
 <!-- GLITCHBYTE-UPLOAD-DOOR:END -->
 
+<!-- GLITCHBYTE-VISITOR-BADGE:START -->
+[![Page Views](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FHellfire13666%2Frosieriot-overdrive-2026&count_bg=%23FF1493&title_bg=%23080808&icon=&icon_color=%23FFFFFF&title=PAGE+VIEWS&edge_flat=false)](https://github.com/Hellfire13666/rosieriot-overdrive-2026)
+<!-- GLITCHBYTE-VISITOR-BADGE:END -->
+
+
 <div align="center">
 
 ![RosieRiot Overdrive banner](rosieriot_overdrive_github_and_vault_bundle/assets/rosieriot-overdrive-banner.png)

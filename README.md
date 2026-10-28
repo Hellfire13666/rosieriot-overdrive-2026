@@ -3,7 +3,7 @@
 <!-- GLITCHBYTE-UPLOAD-DOOR:END -->
 
 <!-- GLITCHBYTE-VISITOR-BADGE:START -->
-[![Page Views](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FHellfire13666%2Frosieriot-overdrive-2026&label=PAGE%20VIEWS&icon=emoji-smile&color=%23FF1493&style=flat-square)](https://github.com/Hellfire13666/rosieriot-overdrive-2026)
+[![Page Views](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FHellfire13666%2Frosieriot-overdrive-2026&label=PAGE%20VIEWS&icon=skull&color=%23FF1493&style=flat-square)](https://github.com/Hellfire13666/rosieriot-overdrive-2026)
 <!-- GLITCHBYTE-VISITOR-BADGE:END -->
 
 

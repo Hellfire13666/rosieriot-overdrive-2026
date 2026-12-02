@@ -159,3 +159,17 @@ Every release gets a versioned backup package, an inventory with SHA-256 checksu
 > The Cultivation Room currently shares the headquarters repository upload door. Keep dated offline backups; never upload credentials or private reports into public GitHub repositories.
 
 <!-- GLITCHBYTE LAB NAV END -->
+
+
+<!-- VOIDVENOM:START -->
+## 🌈 VOIDVENOM // CHROMATIC PRISM
+
+**SWEET SPOT 08 · DEEP SPECTRUM · December 1, 2026**
+
+[![Approved VOIDVENOM artwork](https://raw.githubusercontent.com/Hellfire13666/VOIDVENOM/main/Voidvenom%20Chromatic%20Prism%20Banner.png)](https://hellfire13666.github.io/VOIDVENOM/)
+
+[**Guest installer and 20 recipes**](https://hellfire13666.github.io/VOIDVENOM/) · [**Official source and documentation**](https://github.com/Hellfire13666/VOIDVENOM)
+
+Linux research cockpit featuring Privacy Prism, Voidreign, Violet Shell, Chromatic Decoder, Prism Dive and Deep Spectrum. Includes mandatory dependencies, EASY FOUR installation and the `voidvenom` launcher. Public guest page and artwork approved by the maintainer. Fresh-machine installation verification remains outstanding.
+
+<!-- VOIDVENOM:END -->
